@@ -1,0 +1,12 @@
+{
+    "name": "Lead",
+    "module": "Simple-crm-66542d68",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
